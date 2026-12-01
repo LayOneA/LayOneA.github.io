@@ -28,4 +28,4 @@ I am a member of the [Reinforcement Learning & Responsible AI Research Group](ht
 I am open to all potential learning opportunities and internship opportunities.
 
 If you would like to contact me, please send me an email. My email address is listed below.
-- **Email**: [jiahaoyang131@gmail.com](jiahaoyang131@gmail.com) or [jiahaoyang2@link.cuhk.edu.cn](jiahaoyang2@link.cuhk.edu.cn)
+- **Email**: [layonea134@gmail.com](layonea134@gmail.com) or [jiahaoyang2@link.cuhk.edu.cn](jiahaoyang2@link.cuhk.edu.cn)
